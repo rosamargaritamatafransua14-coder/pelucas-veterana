@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- Tipos simples reutilizables -->
+  <xs:simpleType name="categoriaTipo">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Natural"/>
+      <xs:enumeration value="Sintetica"/>
+      <xs:enumeration value="Fantasia"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="idTipo">
+    <xs:restriction base="xs:ID">
+      <xs:pattern value="P[0-9]{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="hexTipo">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="#[0-9A-Fa-f]{6}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="precioTipo">
+    <xs:restriction base="xs:decimal">
+      <xs:minExclusive value="0"/>
+      <xs:fractionDigits value="2"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="stockTipo">
+    <xs:restriction base="xs:nonNegativeInteger"/>
+  </xs:simpleType>
+
+  <xs:simpleType name="textoCorto">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="3"/>
+      <xs:maxLength value="80"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Elementos con atributos -->
+  <xs:element name="largo">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:positiveInteger">
+          <xs:attribute name="unidad" type="xs:string" use="required"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="color">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="textoCorto">
+          <xs:attribute name="hex" type="hexTipo" use="required"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="precio">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="precioTipo">
+          <xs:attribute name="moneda" type="xs:string" use="required"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Estructura principal -->
+  <xs:element name="peluca">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="nombre" type="textoCorto"/>
+        <xs:element name="material" type="textoCorto"/>
+        <xs:element ref="largo"/>
+        <xs:element ref="color"/>
+        <xs:element ref="precio"/>
+        <xs:element name="stock" type="stockTipo"/>
+        <xs:element name="descripcion" type="xs:string"/>
+        <xs:element name="imagen" type="xs:string"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="idTipo" use="required"/>
+      <xs:attribute name="categoria" type="categoriaTipo" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="catalogo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="pelucas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element ref="peluca" minOccurs="6" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

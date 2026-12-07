@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="datos.xsd">
+
+  <pelucas>
+    <peluca id="P001" categoria="Natural">
+      <nombre>Cabello Humano Lacio Premium</nombre>
+      <material>Cabello humano 100%</material>
+      <largo unidad="cm">60</largo>
+      <color hex="#2B1B17">Negro Azabache</color>
+      <precio moneda="DOP">18500.00</precio>
+      <stock>5</stock>
+      <descripcion>Peluca lacia de cabello humano con encaje frontal, acabado sedoso y movimiento natural.</descripcion>
+      <imagen>img/productos/P001.png</imagen>
+    </peluca>
+
+    <peluca id="P002" categoria="Natural">
+      <nombre>Ondas Naturales Dorado Miel</nombre>
+      <material>Cabello humano 100%</material>
+      <largo unidad="cm">55</largo>
+      <color hex="#C9A24B">Rubio Dorado</color>
+      <precio moneda="DOP">21900.00</precio>
+      <stock>3</stock>
+      <descripcion>Ondas suaves con reflejos dorados, ideal para eventos y uso diario.</descripcion>
+      <imagen>img/productos/P002.png</imagen>
+    </peluca>
+
+    <peluca id="P003" categoria="Sintetica">
+      <nombre>Bob Clásico Rosa Fucsia</nombre>
+      <material>Fibra sintética termorresistente</material>
+      <largo unidad="cm">30</largo>
+      <color hex="#EB0089">Rosa Fucsia</color>
+      <precio moneda="DOP">3200.00</precio>
+      <stock>12</stock>
+      <descripcion>Corte bob moderno en tono fucsia vibrante, ligero y fácil de cuidar.</descripcion>
+      <imagen>img/productos/P003.png</imagen>
+    </peluca>
+
+    <peluca id="P004" categoria="Sintetica">
+      <nombre>Larga Lisa Castaño Chocolate</nombre>
+      <material>Fibra sintética premium</material>
+      <largo unidad="cm">70</largo>
+      <color hex="#5A3A29">Castaño Chocolate</color>
+      <precio moneda="DOP">4800.00</precio>
+      <stock>9</stock>
+      <descripcion>Melena larga y lisa con flequillo lateral, lista para usar sin peinado extra.</descripcion>
+      <imagen>img/productos/P004.png</imagen>
+    </peluca>
+
+    <peluca id="P005" categoria="Natural">
+      <nombre>Rizos Definidos Cobre</nombre>
+      <material>Cabello humano mezclado</material>
+      <largo unidad="cm">45</largo>
+      <color hex="#B4562E">Cobre Intenso</color>
+      <precio moneda="DOP">14500.00</precio>
+      <stock>4</stock>
+      <descripcion>Rizos definidos y voluminosos con tono cobrizo que resalta el rostro.</descripcion>
+      <imagen>img/productos/P005.png</imagen>
+    </peluca>
+
+    <peluca id="P006" categoria="Fantasia">
+      <nombre>Azul Eléctrico Fantasía</nombre>
+      <material>Fibra sintética</material>
+      <largo unidad="cm">50</largo>
+      <color hex="#01ACF1">Azul Eléctrico</color>
+      <precio moneda="DOP">3900.00</precio>
+      <stock>7</stock>
+      <descripcion>Color vibrante inspirado en nuestra marca, perfecta para fiestas, shows y cosplay.</descripcion>
+      <imagen>img/productos/P006.png</imagen>
+    </peluca>
+
+    <peluca id="P007" categoria="Fantasia">
+      <nombre>Platino Glamour Ondulado</nombre>
+      <material>Fibra sintética premium</material>
+      <largo unidad="cm">65</largo>
+      <color hex="#E8E0CE">Platino</color>
+      <precio moneda="DOP">5600.00</precio>
+      <stock>6</stock>
+      <descripcion>Ondas tipo Hollywood en tono platino, con brillo elegante y volumen.</descripcion>
+      <imagen>img/productos/P007.png</imagen>
+    </peluca>
+
+    <peluca id="P008" categoria="Natural">
+      <nombre>Frontal Lace Negro Profundo</nombre>
+      <material>Cabello humano 100%</material>
+      <largo unidad="cm">75</largo>
+      <color hex="#14100F">Negro Profundo</color>
+      <precio moneda="DOP">26000.00</precio>
+      <stock>2</stock>
+      <descripcion>Nuestra pieza insignia: frontal lace invisible, línea de cabello natural y máxima duración.</descripcion>
+      <imagen>img/productos/P008.png</imagen>
+    </peluca>
+  </pelucas>
+</catalogo>
