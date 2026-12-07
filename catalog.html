@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Pelucas Veterana</title>
+  <meta name="description" content="Pelucas Veterana: centro de postura y venta de pelucas naturales, sintéticas y de fantasía en Barahona.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a href="index.html" class="marca">
+      <img src="img/logo-transparente.png" alt="Pelucas Veterana, ir al inicio" width="70" height="70">
+    </a>
+    <nav aria-label="Navegación principal">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir o cerrar menú">☰</button>
+      <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <header class="pagina-titulo">
+      <h1>Nuestro <span class="titulo-oro">catálogo</span></h1>
+    </header>
+
+    <section aria-labelledby="titulo-catalogo">
+      <div class="contenedor">
+        <h2 id="titulo-catalogo" class="centro">Encuentra tu peluca ideal</h2>
+        <div class="filtros" role="group" aria-label="Filtrar por categoría">
+          <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-filtro="Natural" aria-pressed="false">Natural</button>
+          <button type="button" data-filtro="Sintetica" aria-pressed="false">Sintética</button>
+          <button type="button" data-filtro="Fantasia" aria-pressed="false">Fantasía</button>
+        </div>
+
+        <!-- Aquí inserta JavaScript el resultado de XML + XSLT -->
+        <div id="catalogo" aria-live="polite">Cargando catálogo…</div>
+        <noscript>Activa JavaScript para ver el catálogo.</noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><strong>Pelucas Veterana</strong> · Barahona, República Dominicana</p>
+    <p>Proyecto final – Diseño de Páginas y Aplicaciones Web I · UCATEBA</p>
+    <p>Desarrollado por Rosa Mata · Matrícula 2024-0923 · 2026</p>
+  </footer>
+
+  <script src="js/xslt-polyfill.min.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+</body>
+</html>
