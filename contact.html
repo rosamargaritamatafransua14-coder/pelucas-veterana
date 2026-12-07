@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Pelucas Veterana</title>
+  <meta name="description" content="Pelucas Veterana: centro de postura y venta de pelucas naturales, sintéticas y de fantasía en Barahona.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a href="index.html" class="marca">
+      <img src="img/logo-transparente.png" alt="Pelucas Veterana, ir al inicio" width="70" height="70">
+    </a>
+    <nav aria-label="Navegación principal">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir o cerrar menú">☰</button>
+      <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <header class="pagina-titulo">
+      <h1><span class="titulo-oro">Contáctanos</span></h1>
+    </header>
+
+    <section aria-labelledby="titulo-form">
+      <div class="contenedor contacto-grid">
+
+        <form id="form-contacto" novalidate>
+          <h2 id="titulo-form">Escríbenos</h2>
+
+          <div class="campo">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name" aria-describedby="err-nombre">
+            <small class="error" id="err-nombre" role="alert"></small>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono *</label>
+            <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{3}-?[0-9]{3}-?[0-9]{4}" placeholder="809-555-1234" autocomplete="tel" aria-describedby="err-telefono">
+            <small class="error" id="err-telefono" role="alert"></small>
+          </div>
+
+          <div class="campo">
+            <label for="email">Correo electrónico *</label>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="err-email">
+            <small class="error" id="err-email" role="alert"></small>
+          </div>
+
+          <div class="campo">
+            <label for="servicio">Servicio de interés *</label>
+            <select id="servicio" name="servicio" required aria-describedby="err-servicio">
+              <option value="">Selecciona una opción</option>
+              <option>Compra de peluca</option>
+              <option>Postura y ajuste</option>
+              <option>Lavado y mantenimiento</option>
+              <option>Corte y estilizado</option>
+            </select>
+            <small class="error" id="err-servicio" role="alert"></small>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required minlength="10" aria-describedby="err-mensaje"></textarea>
+            <small class="error" id="err-mensaje" role="alert"></small>
+          </div>
+
+          <button type="submit" class="btn">Enviar mensaje</button>
+          <p id="exito" class="exito" role="status" hidden>¡Gracias! Recibimos tu mensaje y te contactaremos pronto.</p>
+        </form>
+
+        <aside class="info-contacto" aria-labelledby="titulo-info">
+          <h2 id="titulo-info">Visítanos</h2>
+          <ul>
+            <li><strong>📍 Dirección:</strong> Calle Principal #00, Santo Domingo</li>
+            <li><strong>📞 Teléfono:</strong> <a href="tel:+18095551234">809-555-1234</a></li>
+            <li><strong>💬 WhatsApp:</strong> <a href="https://wa.me/18095551234">Escríbenos</a></li>
+            <li><strong>🕘 Horario:</strong> Lunes a sábado, 9:00 a.m. – 6:00 p.m.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><strong>Pelucas Veterana</strong> · Santo Domingo, República Dominicana</p>
+    <p>Proyecto final – Diseño de Páginas y Aplicaciones Web I · UCATEBA</p>
+    <p>Desarrollado por Rosa Mata · Matrícula 2024-0923· 2026</p>
+  </footer>
+
+  <script src="js/menu.js" defer></script>
+  <script src="js/formulario.js" defer></script>
+</body>
+</html>
